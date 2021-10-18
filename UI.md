@@ -19,6 +19,8 @@
 
 ## Menu
 
+![ARF-Editor Menu Screenshot](https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/arf_menu?raw=True)
+
 -	<details>
 	<summary>Datei</summary>
 
