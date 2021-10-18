@@ -63,9 +63,10 @@
 	-	<details>
 		<summary>Fenster</summary>
                 <br />
+                <img src="https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/menu/tools/fenster/wechseln_2.png?raw=True"/>
                 <img src="https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/menu/tools/fenster/wechseln.png?raw=True"/>
-
-		-	<details>
+                
+                -	<details>
 			<summary>Wechseln</summary>
 			
 			- `ARC-Editor`
