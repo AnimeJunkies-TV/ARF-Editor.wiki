@@ -1,1 +1,192 @@
-...
+
+Es gibt zwei Editoren, den ARC und ARA Editor.
+
+## Regeln
+
+Es gibt spezielle "Regeln" im Editor. Wenn beispielsweise der Inhalt vom Textfeld zu lang ist, wird jede weitere Eingabe ignoriert
+
+### Textfelder
+
+- Zu langer Text
+: Wenn der Text zu lang ist, wird weitere Eingabe ignoriert
+- Kein gültiger Character (siehe [Chartable](#chartable))
+: Wenn ein ungültiges Zeichen eingegeben wurde, wird dieses ignoriert
+
+### Auswahlmenüs
+
+- Nichts ausgewählt
+: Wenn nichts richtig ausgewählt wurde, wird beim Verlassen des Felds automatisch das erste Element in der Auswahlliste ausgewählt
+
+### Zahlenfelder
+
+- Zahl zu hoch oder zu niedrig
+: Wenn eine Zahl zu hoch oder zu niedrig ist, wird es automatisch zum Maximum/Minimum gesetzt
+
+## Menu
+
+-	<details>
+	<summary>Datei</summary>
+
+	-	<details>
+		<summary>Neu</summary>
+
+		- `Karte`
+		: Erstellt eine neue Karte
+		- `Attacke`
+		: Erstellt eine neue Attacke
+
+		</details>
+
+	- `öffnen`
+	: Öffnet eine Datei und den dazugehörigen Editor
+
+	- `Speichern`
+	: Überschreibt die aktuell geöffnete Datei wenn eine geöffnet wurde, ansonsten wird der _speichern unter_ Dialog angezeigt
+
+	- `Speichern unter`
+	: Speichert die aktuelle Daten in einer neuen Datei
+
+
+	</details>
+-	<details>
+	<summary>Tools</summary>
+
+	- `In Datenbank eintragen`
+	: Speichert die aktuellen Daten in der Datenbank (sollte nicht notwendig sein zu nutzen)
+
+	- `Prüfen`
+	: Sieht je nach Editor anders aus. Hiermit können die aktuellen Daten auf Gültigkeit überprüft werden
+
+	-	<details>
+		<summary>Fenster</summary>
+
+		-	<details>
+			<summary>Wechseln</summary>
+			
+			- `ARC-Editor`
+			: Wechselt zum Karteneditor
+			- `ARA-Editor`
+			: Wechselt zum Attackeneditor
+
+			</details>
+
+		</details>
+
+	</details>
+
+-   <details>
+    <summary>Optionen</summary>
+
+    - `Datenbankpfad auswählen`
+    : Setzt den Pfad zur Datenbank für Vervollständigung von Attacken und Karten
+
+    </details>
+
+</details>
+
+## ARC-Editor
+
+### Allgemein
+
+> Hier sind allgemeine Informationen über die Karte
+
+- `ID`
+: Die ID von der Karte
+
+- `Name`
+: Der Name von der Karte
+
+- `Beschreibung`
+: Eine kurze Beschreibung von der Karte
+
+- `Herkunft`
+: Der Anime aus der die Karte stammt
+
+- `Seltenheit`
+: Wie selten die Karte ist
+
+- `Geschlecht`
+: Das Geschlecht der Karte
+
+- `Boost mit Karten`
+: Fünf Karten, bei denen diese Karte im Kampf einen Statuswertboost bekommt
+
+
+### Stats
+
+> Hier sind alle Statuswerte der Karte
+
+- `Level`
+: Das Level der Karte wenn man diese erhält
+
+- `Statuswerte`
+: Dieses Feld zeigt die Summe der Statuswerte an, wenn dieses Feld überschritten wird, sind die Werte ungültig
+
+- `Angriff`
+: Wie stark die Angriffe der Karte sein sollen
+
+- `Verteidigung`
+: Wie stark der gegnerische Schaden verringert werden soll
+
+- `Schnelligkeit`
+: Dieser Wert gibt an welche Karte zuerst ran kommt, außerdem wird bei höherer Schnelligkeit die Chance auf einen Volltreffer verringert
+
+- `Lebenspunkte`
+: Wieviele Lebenspunkte die Karte hat
+
+- `Attacken`
+: 4 Attacken die die Karte standartmäßig für den Kampf besitzt
+
+- `Erlernbare Attacken`
+: 30 Attacken die per Levelaufstieg erlernt werden können, `Erlernbare Attacke` ist die Attacke die erlernt werden kann und `Level` das Level das erreicht werden muss um diese Attacke zu erlernen
+
+### Attacken erlernbar per Item
+
+Eine Liste von Attacken, die durch andere Wege wie Levelaufstieg erlernt werden können
+
+## ARA-Editor
+
+- `ID`
+: Die ID von der Attacke
+
+- `Name`
+: Der Name der Attacke
+
+- `Anzeigetext`
+: Der Text der Angezeigt wird wenn die Attacke ausgeführt wird. Siehe [Formatierung](#atf)
+
+- `Typ`
+: Der Typ der Attacke
+    - `Angriff`
+    : Die Attacke macht Schaden
+
+    - `Verteidigung`
+    : Die Attacke verringert Schaden
+
+    - `Heilung`
+    : Die Attacke heilt Schaden
+
+    - `Boost`
+    : Die Attacke boostet Statuswerte einer eigenen Karte
+
+    - `Statusänderung`
+    : Die Attacke gibt einer gegnerischen Karte einen schlechten Effekt
+
+- `Stärke`
+: Wie stark die Attacke ist
+
+- `Fläche`
+: Wieviele Gegner die Attacke trifft.
+> Bei 2 Gegnern wird das ausgewählte Ziel und ein Zufälliges der restlichen zwei Karten getroffen, bei 3 werden alle gegnerischen Karten getroffen
+
+- [x] `Statusänderung bei Attacke`
+: Wenn dieses Feld ausgewählt wird, macht die Attacke zusätlich einen Effekt
+
+- `Status`
+: Der Effekt der das Ziel erhält
+
+- `Chance`
+: Wie die Chance steht das dieser Effekt eintritt (1 zu dem Wert)
+
+- `Beschreibung`
+: Die Beschreibung von der Attacke
