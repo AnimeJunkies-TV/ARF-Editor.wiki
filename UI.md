@@ -147,7 +147,7 @@ Eine Liste von Attacken, die durch andere Wege wie Levelaufstieg erlernt werden 
 
 ## ARA-Editor
 
-# insert image here
+![ARA-Editor Screenshot](https://github.com/AnimeJunkies-TV/ARF-Editor/tree/master/screenshots/ara.png)
 
 - `ID`
 : Die ID von der Attacke
