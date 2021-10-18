@@ -20,7 +20,7 @@ Genau wie das Header lassen sich ARF-Dateien in verschiedene Blöcke teilen, die
 
 
 Notiz
-> Strings sind encodiert, für die Charactertabelle siehe [hier](#chartable)
+> Strings sind encodiert, für die Charactertabelle siehe [hier](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#chartable)
 
 ## ARC
 
