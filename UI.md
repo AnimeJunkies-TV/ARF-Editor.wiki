@@ -1,7 +1,5 @@
 ## Regeln
 
-Es gibt spezielle "Regeln" im Editor. Wenn beispielsweise der Inhalt vom Textfeld zu lang ist, wird jede weitere Eingabe ignoriert
-
 ### Textfelder
 
 - Zu langer Text
@@ -142,6 +140,8 @@ Es gibt spezielle "Regeln" im Editor. Wenn beispielsweise der Inhalt vom Textfel
 : 30 Attacken die per Levelaufstieg erlernt werden können, `Erlernbare Attacke` ist die Attacke die erlernt werden kann und `Level` das Level das erreicht werden muss um diese Attacke zu erlernen
 
 ### Attacken erlernbar per Item
+
+# insert image here
 
 Eine Liste von Attacken, die durch andere Wege wie Levelaufstieg erlernt werden können
 
