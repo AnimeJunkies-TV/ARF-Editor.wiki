@@ -83,7 +83,7 @@
 
 ### Allgemein
 
-# insert image here
+![ARC-Editor Allgemein Screenshot](https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/arc_allgemein.png?raw=True)
 
 > Hier sind allgemeine Informationen über die Karte
 
@@ -111,7 +111,7 @@
 
 ### Stats
 
-# insert image here
+![ARC-Editor Stats Screenshot](https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/arc_stats.png?raw=True)
 
 > Hier sind alle Statuswerte der Karte
 
@@ -141,13 +141,13 @@
 
 ### Attacken erlernbar per Item
 
-# insert image here
+![ARC-Editor erlernbare Attacken per Items Screenshot](https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/arc_aepi.png?raw=True)
 
 Eine Liste von Attacken, die durch andere Wege wie Levelaufstieg erlernt werden können
 
 ## ARA-Editor
 
-![ARA-Editor Screenshot](https://github.com/AnimeJunkies-TV/ARF-Editor/tree/master/screenshots/ara.png)
+![ARA-Editor Screenshot](https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/ara.png?raw=True)
 
 - `ID`
 : Die ID von der Attacke
