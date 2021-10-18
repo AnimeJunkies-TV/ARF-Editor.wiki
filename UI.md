@@ -1,6 +1,3 @@
-
-Es gibt zwei Editoren, den ARC und ARA Editor.
-
 ## Regeln
 
 Es gibt spezielle "Regeln" im Editor. Wenn beispielsweise der Inhalt vom Textfeld zu lang ist, wird jede weitere Eingabe ignoriert
