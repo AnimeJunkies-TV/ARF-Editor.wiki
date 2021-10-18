@@ -4,7 +4,7 @@
 
 - Zu langer Text
 : Wenn der Text zu lang ist, wird weitere Eingabe ignoriert
-- Kein gültiger Character (siehe [Chartable](#chartable))
+- Kein gültiger Character (siehe [Chartable](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#chartable))
 : Wenn ein ungültiges Zeichen eingegeben wurde, wird dieses ignoriert
 
 ### Auswahlmenüs
@@ -169,7 +169,7 @@ Eine Liste von Attacken, die durch andere Wege wie Levelaufstieg erlernt werden 
 : Der Name der Attacke
 
 - `Anzeigetext`
-: Der Text der Angezeigt wird wenn die Attacke ausgeführt wird. Siehe [Formatierung](#atf)
+: Der Text der Angezeigt wird wenn die Attacke ausgeführt wird. Siehe [Formatierung](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#atf)
 
 - `Typ`
 : Der Typ der Attacke
