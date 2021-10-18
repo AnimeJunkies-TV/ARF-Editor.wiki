@@ -85,6 +85,8 @@ Es gibt spezielle "Regeln" im Editor. Wenn beispielsweise der Inhalt vom Textfel
 
 ### Allgemein
 
+# insert image here
+
 > Hier sind allgemeine Informationen über die Karte
 
 - `ID`
@@ -110,6 +112,8 @@ Es gibt spezielle "Regeln" im Editor. Wenn beispielsweise der Inhalt vom Textfel
 
 
 ### Stats
+
+# insert image here
 
 > Hier sind alle Statuswerte der Karte
 
@@ -142,6 +146,8 @@ Es gibt spezielle "Regeln" im Editor. Wenn beispielsweise der Inhalt vom Textfel
 Eine Liste von Attacken, die durch andere Wege wie Levelaufstieg erlernt werden können
 
 ## ARA-Editor
+
+# insert image here
 
 - `ID`
 : Die ID von der Attacke
