@@ -7,11 +7,11 @@ Das hier ist ein Windows-Form Editor geschrieben in C# um das Erstellen und Bear
 
 ## Inhalt
 
-- `Dateien`
+- [`Dateien`](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Dateien)
 : Die verschiedenen Dateitypen und deren Aufbau erklärt
-- `Resourcen`
+- [`Resourcen`](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen)
 : Wichtige festgelegte Werte für die Dateien
-- `UI`
+- [`UI`](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/UI)
 : Erklärung von User-Interface des Editors
 
 Rechts im Menu siehst du alle Einträge hier im Wiki. Sieh dich gerne etwas um!
