@@ -65,15 +65,12 @@
                 <br />
                 <img src="https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/menu/tools/fenster/wechseln_2.png?raw=True"/>
                 <img src="https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/menu/tools/fenster/wechseln.png?raw=True"/>
-                -       <details>
-			<summary>Wechseln</summary>
+                
 			
-			- `ARC-Editor`
-			: Wechselt zum Karteneditor
-			- `ARA-Editor`
-			: Wechselt zum Attackeneditor
-
-			</details>
+	    - `Wechseln`: `ARC-Editor`
+	    : Wechselt zum Karteneditor
+	    - `Wechseln`: `ARA-Editor`
+	    : Wechselt zum Attackeneditor
 
 		</details>
 
