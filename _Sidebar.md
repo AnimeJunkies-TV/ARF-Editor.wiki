@@ -1,6 +1,5 @@
-```
-Inhaltsverzeichnis für das Wiki
-```
+### Inhaltsverzeichnis für das Wiki
+
 
 ## [**Home**][home]
 Das Hauptmenu von dem Wiki
