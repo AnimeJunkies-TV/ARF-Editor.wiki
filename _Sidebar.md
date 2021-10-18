@@ -1,13 +1,17 @@
-Inhaltsverzeichnis für das Wiki
+**Inhaltsverzeichnis für das Wiki**
 
-### [`Home`](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Home)
-Hauptmenu für das Wiki
+## [**Home**][home]
+Das Hauptmenu von dem Wiki
+## [**UI**][ui]
+Hilfe zum ARF-Editor Menu
+## [**Dateien**][dateien]
+Aufbau von den verschiedenen Dateitypen
+## [**Resourcen**][resourcen]
+Wichtige festgelegte Werte
 
-### [`UI`](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/UI)
-Erklärung von User-Interface des Editors
 
-### [`Dateien`](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Dateien)
-Die verschiedenen Dateitypen und deren Aufbau erklärt
 
-### [`Resourcen`](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen)
-Wichtige festgelegte Werte für die Dateien
+[home]: https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Home
+[ui]: https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/UI
+[dateien]: https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Dateien
+[resourcen]: https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen
