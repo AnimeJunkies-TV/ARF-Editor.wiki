@@ -48,9 +48,9 @@ Allgemeine Daten über die Karte
 |Beschreibung		|`0x022`  :  `0x122`|string				|Beschreibung der Karte											|
 |Herkunft			|`0x122`  :  `0x142`|string				|Der Name vom Anime												|
 |Zusammenspiel		|`0x142`  :  `0x14C`|ushort[5]			|Fünf IDs bei denen die Karte einen Boost im Kampf bekommt		|
-|Seltenheit			|`0x14C`  :  `0x14D`|byte				|Die [Seltenheit](#seltenheit)                                  |
-|Geschlecht         |`0x14D`  :  `0x14E`|byte               |Das [Geschlecht](#geschlecht)                                  |
-|Elemente           |`0x14E`  :  `0x151`|byte[2]            |Die zwei [Elemente](#elemente)                                 |
+|Seltenheit			|`0x14C`  :  `0x14D`|byte				|Die [Seltenheit](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#seltenheit)                                  |
+|Geschlecht         |`0x14D`  :  `0x14E`|byte               |Das [Geschlecht](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#geschlecht)                                  |
+|Elemente           |`0x14E`  :  `0x151`|byte[2]            |Die zwei [Elemente](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#elemente)                                 |
 |Checksum			|`0x151`  :  `0x153`|byte[2]			|Checksum zum Prüfen des Blockes								|
 
 
@@ -146,15 +146,15 @@ Die Attacke ist nur in zwei Blöcke geteilt, das Header und der Body
 |-------------------|-------------------|-------------------|---------------------------------------------------------------|
 |ID                 |`0x000`  :  `0x002`|ushort             |Die ID der Attacke                                             |
 |Name               |`0x002`  :  `0x022`|string             |Der Name der Karte                                             |
-|AnzeigeText        |`0x022`  :  `0x122`|string             |[Text](#atf) der angezeigt wird, wenn die Attacke benutzt wird |
-|Typ                |`0x122`  :  `0x123`|byte               |Der [Typ](#attackentyp) der Attacke                            |
+|AnzeigeText        |`0x022`  :  `0x122`|string             |[Text](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#atf) der angezeigt wird, wenn die Attacke benutzt wird |
+|Typ                |`0x122`  :  `0x123`|byte               |Der [Typ](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#attackentyp) der Attacke                            |
 |Range				|`0x123`  :  `0x124`|byte				|Wieviele Gegner die Attacke treffen kann						|
-|Effekt             |`0x124`  :  `0x125`|byte               |Der [Effekttyp](#effekttyp) von der Attacke                    |
+|Effekt             |`0x124`  :  `0x125`|byte               |Der [Effekttyp](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#effekttyp) von der Attacke                    |
 |Effekt Stärke		|`0x125`  :  `0x126`|byte				|Wie stark der Effekt wirkt										|
 |Chance             |`0x127`  :  `0x128`|byte               |Mit welcher Chance dieser Effekt eintritt                      |
 |Stärke             |`0x128`  :  `0x129`|byte               |Wie stark die Attacke ist										|
 |Beschreibung		|`0x128`  :  `0x228`|string				|Die Beschreibung über die Attacke								|
-|Element            |`0x228`  :  `0x229`|byte               |Das [Element](#element) der Attacke                            |
+|Element            |`0x228`  :  `0x229`|byte               |Das [Element](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#element) der Attacke                            |
 |Checksum           |`0x229`  :  `0x22B`|byte[2]            |Checksum zum prüfen vom Block									|
 
 </details>
