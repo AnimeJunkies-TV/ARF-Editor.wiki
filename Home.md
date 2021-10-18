@@ -7,11 +7,11 @@ Das hier ist ein Windows-Form Editor geschrieben in C# um das Erstellen und Bear
 
 ## Inhalt
 
-- `Datei`
+- `Dateien`
 : Die verschiedenen Dateitypen und deren Aufbau erklärt
 - `Resourcen`
-: Wichtige Werte für die Dateien
-- `Editor` 
-: Hilfe für den Editor
+: Wichtige festgelegte Werte für die Dateien
+- `UI`
+: Erklärung von User-Interface des Editors
 
 Rechts im Menu siehst du alle Einträge hier im Wiki. Sieh dich gerne etwas um!
