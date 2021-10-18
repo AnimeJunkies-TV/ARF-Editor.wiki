@@ -23,9 +23,13 @@
 
 -	<details>
 	<summary>Datei</summary>
+        <br />
+        <img src="https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/menu/datei/datei.png?raw=True"/>
 
 	-	<details>
 		<summary>Neu</summary>
+                <br />
+                <img src="https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/menu/datei/neu.png?raw=True"/>
 
 		- `Karte`
 		: Erstellt eine neue Karte
@@ -47,6 +51,8 @@
 	</details>
 -	<details>
 	<summary>Tools</summary>
+        <br />
+        <img src="https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/menu/tools/tools.png?raw=True"/>
 
 	- `In Datenbank eintragen`
 	: Speichert die aktuellen Daten in der Datenbank (sollte nicht notwendig sein zu nutzen)
@@ -56,6 +62,8 @@
 
 	-	<details>
 		<summary>Fenster</summary>
+                <br />
+                <img src="https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/menu/tools/fenster/wechseln.png?raw=True"/>
 
 		-	<details>
 			<summary>Wechseln</summary>
@@ -73,9 +81,14 @@
 
 -   <details>
     <summary>Optionen</summary>
+    <br />
+    <img src="https://github.com/AnimeJunkies-TV/ARF-Editor/blob/master/screenshots/menu/optionen/optionen.png?raw=True"/>
 
     - `Datenbankpfad auswählen`
     : Setzt den Pfad zur Datenbank für Vervollständigung von Attacken und Karten
+
+    - `Informationen`
+    : Zeigt Informationen zum Editor an
 
     </details>
 
