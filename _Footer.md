@@ -1,1 +1,1 @@
-Falls du irgendwelche Fragen oder Probleme hast, schreib einfach per discord oder so
+Falls du irgendwelche Fragen oder Probleme hast, schreib einfach per [**discord**](https://discord.com/users/539459006847254542) oder so
