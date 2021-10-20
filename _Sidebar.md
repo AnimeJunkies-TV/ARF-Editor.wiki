@@ -7,9 +7,9 @@ Das Hauptmenu von dem Wiki
 Hilfe zum ARF-Editor Menu
 ## [**Dateien**][dateien]
 Aufbau von den verschiedenen Dateitypen
-#### [**Header**][dateien]
-#### [**ARC**][dateien]
-#### [**ARA**][dateien]
+- [**Header**][dateien]
+- [**ARC**][dateien]
+- [**ARA**][dateien]
 ## [**Resourcen**][resourcen]
 Wichtige festgelegte Werte
 
