@@ -1,16 +1,16 @@
 ### Inhaltsverzeichnis für das Wiki
 
 
-## [**Home**][/Home]
+## [**Home**](/Home)
 Das Hauptmenu von dem Wiki
-## [**UI**][/UI]
+## [**UI**](/UI)
 Hilfe zum ARF-Editor Menu
-## [**Dateien**][/dateien]
+## [**Dateien**](/dateien)
 Aufbau von den verschiedenen Dateitypen
 - [**Header**][dateien]
 - [**ARC**][dateien]
 - [**ARA**][dateien]
-## [**Resourcen**][/resourcen]
+## [**Resourcen**](/resourcen)
 Wichtige festgelegte Werte
 
 
