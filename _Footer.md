@@ -1,1 +1,1 @@
-> Bei irgendwelchen Fragen oder Problemen, schreib einfach per [**discord**](https://discord.com/users/539459006847254542) oder so
+Bei irgendwelchen Fragen oder Problemen, schreib einfach per [**discord**](https://discord.com/users/539459006847254542) oder so
