@@ -24,7 +24,7 @@
 - `0x01`: Ungewöhnlich
 - `0x02`: Selten
 - `0x03`: Episch
-- `0x04`: Legender
+- `0x04`: Legendär
 - `0x05`: Mystisch
 
 <h2 id="attackentyp">Attacken-Typen</h2>
