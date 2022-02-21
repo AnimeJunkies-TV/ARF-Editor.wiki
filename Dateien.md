@@ -1,6 +1,9 @@
 ARF steht für AnimeRoyale-File und beschreibt alle Dateientypen für AnimeRoyale
 
 
+**Notiz**
+> Die Byteorder ist `big`
+
 ## Header
 
 Der Headerblock ist geteilt in `0x00` : `0x0D`
