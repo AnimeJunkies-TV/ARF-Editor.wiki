@@ -117,7 +117,7 @@ FF
 Erlernbare Attacken sind in zwei Blocke aufgeteilt:
 - `0x177` : `0x1D1`
 > 30 Attacken die durch Levelaufstieg erlernt werden können
-- `0x1D1` : `0x235`
+- `0x1D1` : `0x2FD`
 > 100 Attacken die durch andere Wege wie Items oder so erlernt werden können
 
 Das Format ist gleich, der gesamte Block ist unterteilt in 130 mal [`byte`: Level, `byte, byte` (ushort) Attacken ID].
