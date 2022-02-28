@@ -53,8 +53,8 @@ Allgemeine Daten über die Karte
 |Zusammenspiel		|`0x142`  :  `0x14C`|ushort[5]			|Fünf IDs bei denen die Karte einen Boost im Kampf bekommt		|
 |Seltenheit			|`0x14C`  :  `0x14D`|byte				|Die [Seltenheit](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#seltenheit)                                  |
 |Geschlecht         |`0x14D`  :  `0x14E`|byte               |Das [Geschlecht](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#geschlecht)                                  |
-|Elemente           |`0x14E`  :  `0x151`|byte[2]            |Die zwei [Elemente](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#elemente)                                 |
-|Checksum			|`0x151`  :  `0x153`|byte[2]			|Checksum zum Prüfen des Blockes								|
+|Elemente           |`0x14E`  :  `0x150`|byte[2]            |Die zwei [Elemente](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#elemente)                                 |
+|Checksum			|`0x150`  :  `0x152`|byte[2]			|Checksum zum Prüfen des Blockes								|
 
 
 `0x160` : `0x162`
