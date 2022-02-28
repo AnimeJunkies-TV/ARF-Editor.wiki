@@ -10,6 +10,8 @@
 - `0x06`: Erde
 - `0x07`: Gift
 - `0x08`: Medizin
+- `0xFF`: Keins
+
 
 <h2 id="geschlecht">Geschlechter</h2>
 
