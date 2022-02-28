@@ -96,7 +96,7 @@ Alle Attackensachen der Karte
 
 Die Attacken die die Karte im Kampf besitzt
 
-`0x16A` : `0x174`
+`0x16A` : `0x176`
 
 |		Inhalt		|		Adresse		|		 Typ		|							Beschreibung						|
 |-------------------|-------------------|-------------------|---------------------------------------------------------------|
@@ -107,9 +107,9 @@ Die Attacken die die Karte im Kampf besitzt
 |Checksum           |`0x08`   :   `0x0A`|byte[2]            |Checksum zum prüfen vom Block                                  |
 
 
-`0x174` : `0x177`
+`0x176` : `0x177`
 ```
-FF FF FF
+FF
 ```
 
 #### Erlernbare Attacken
