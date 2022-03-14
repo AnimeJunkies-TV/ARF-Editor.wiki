@@ -35,29 +35,20 @@
 - `0x01`: Verteidigung
 - `0x02`: Heilung
 - `0x03`: Boost
-- `0x04`: Effekt
+- `0x04`: Verkleinerung
+- `0x05`: Status
 
 <h2 id="effekttyp">Effekt-Typen</h2>
 
-- `0x00`: Keiner
-- `0x01`: Verbrennung
-- `0x02`: Vergiftung
-- `0x03`: Paralyse
-- `0x04`: Verwirrung
-- `0x05`: Angriffswert verniedrigen
-- `0x06`: Verteidigungswert verniedrigen
-- `0x07`: Angriffswert und Verteidigungswert verniedrigen
-- `0x08`: Schnelligkeitswert verniedrigen
-- `0x09`: Angriffswert und Schnelligkeitswert verniedrigen
-- `0x0A`: Angriffswert, Verteidigungswert, Schnelligkeitswert verniedrigen
-- `0x0B`: Verteidigungswert, Schnelligkeitswert verniedrigen
-- `0x0C`: Angriffswert erhöhen
-- `0x0D`: Verteidigungswert erhöhen
-- `0x0E`: Angriffswert, Verteidigungswert erhöhen
-- `0x0F`: Schnelligkeitswert erhöhen
-- `0x10`: Angriffswert und Schnelligkeitswert erhöhen
-- `0x11`: Angriffswert, Verteidigungswert, Schnelligkeitswert erhöhen
-- `0x12`: Verteidigungswert, Schnelligkeitswert erhöhen
+- `1 << 0`: Angriff
+- `1 << 1`: Verteidigung
+- `1 << 2`: Schnelligkeit
+- `1 << 3`: LP
+- `1 << 4`: Vebrennung
+- `1 << 5`: Vergiftung
+- `1 << 6`: Paralyse
+- `1 << 7`: Verwirrung
+
 
 <h2 id="atf">Anzeige-Text Format</h2>
 
