@@ -152,12 +152,12 @@ Die Attacke ist nur in zwei Blöcke geteilt, das Header und der Body
 |AnzeigeText        |`0x022`  :  `0x122`|string             |[Text](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#atf) der angezeigt wird, wenn die Attacke benutzt wird |
 |Typ                |`0x122`  :  `0x123`|byte               |Der [Typ](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#attackentyp) der Attacke                            |
 |Range				|`0x123`  :  `0x124`|byte				|Wieviele Gegner die Attacke treffen kann						|
-|Effekt             |`0x124`  :  `0x125`|byte               |Der [Effekttyp](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#effekttyp) von der Attacke                    |
-|Effekt Stärke		|`0x125`  :  `0x126`|byte				|Wie stark der Effekt wirkt										|
-|Chance             |`0x126`  :  `0x127`|byte               |Mit welcher Chance dieser Effekt eintritt                      |
-|Stärke             |`0x127`  :  `0x128`|byte               |Wie stark die Attacke ist										|
-|Beschreibung		|`0x128`  :  `0x228`|string				|Die Beschreibung über die Attacke								|
-|Element            |`0x228`  :  `0x229`|byte               |Das [Element](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#element) der Attacke                            |
-|Checksum           |`0x229`  :  `0x22B`|byte[2]            |Checksum zum prüfen vom Block									|
+|Effekt             |`0x124`  :  `0x126`|ushort               |Der [Effekttyp](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#effekttyp) von der Attacke                    |
+|Effekt Stärke		|`0x126`  :  `0x127`|byte				|Wie stark der Effekt wirkt										|
+|Chance             |`0x127`  :  `0x128`|byte               |Mit welcher Chance dieser Effekt eintritt                      |
+|Stärke             |`0x128`  :  `0x129`|byte               |Wie stark die Attacke ist										|
+|Beschreibung		|`0x129`  :  `0x229`|string				|Die Beschreibung über die Attacke								|
+|Element            |`0x229`  :  `0x22A`|byte               |Das [Element](https://github.com/AnimeJunkies-TV/ARF-Editor/wiki/Resourcen#element) der Attacke                            |
+|Checksum           |`0x22A`  :  `0x22C`|byte[2]            |Checksum zum prüfen vom Block									|
 
 </details>
