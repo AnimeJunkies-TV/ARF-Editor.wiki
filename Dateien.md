@@ -67,7 +67,7 @@ FF FF
 
 Statuswerte der Karte
 
-`0x162` : `0x16A`
+`0x162` : `0x16C`
 
 |		Inhalt		|		Adresse		|		 Typ		|							Beschreibung						|
 |-------------------|-------------------|-------------------|---------------------------------------------------------------|
@@ -76,13 +76,9 @@ Statuswerte der Karte
 |Verteidigung       |`0x02`   :   `0x03`|byte               |Wie stark der erlittene Schaden verringert wird                |
 |Schnelligkeit      |`0x03`   :   `0x04`|byte               |Der Wert bestimmt wer im Kampf anfängt                         |
 |LP                 |`0x04`   :   `0x06`|ushort             |Die Anzahl der Lebenspunkte                                    |
-|Checksum           |`0x06`   :   `0x08`|byte[2]            |Checksum zum prüfen des Blocks                                 |
+|Fähigkeit          |`0x06`   :   `0x08`|ushort             |ID von der Hardgecodeten AnimeRoyale Fähigkeit                 |
+|Checksum           |`0x08`   :   `0x10`|byte[2]            |Checksum zum prüfen des Blocks                                 |
 
-
-`0x16A` : `0x16C`
-```
-FF FF
-```
 
 ### Kartenattacken
 
