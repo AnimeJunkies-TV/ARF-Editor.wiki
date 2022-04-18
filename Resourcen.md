@@ -165,19 +165,19 @@ def CRC16_CCITT(data: bytearray, start: int = 0, length: int = None):
 
 C# Code:
 ```py
-public static ushort CRC16_CCITT(byte[] data, int start = 0, int lenght = null)
+public static ushort CRC16_CCITT(byte[] data, int start = 0, int? lenght = null)
 {
     byte top = 0xFF;
     byte bot = 0xFF;
 
-    int end = start + (lenght != null : lenght : data.Length);
+    int end = start + (lenght != null ? lenght.Value : data.Length);
     for(int i = 0; i < end; i++)
     {
         var x = data[i] ^ top;
         x ^= (x >> 4);
-        
+
         top = (byte)(bot ^ (x >> 3) ^ (x << 4));
-        bot = (byte)(x ^ (x << 5));
+	bot = (byte)(x ^ (x << 5));
     }
     return (ushort)(top << 8 | bot);
 }
